@@ -127,7 +127,7 @@ The following diagram illustrates how the different components interact within t
 ### Clone Repository
 
 ```bash
-git clone <url>
+git clone https://github.com/Manjot-kaur1/study-tracker-backend.git
 ```
 
 ```bash
